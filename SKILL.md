@@ -1,10 +1,11 @@
 ---
 name: rbc-core
 description: "Сайт РБК (rbc.ru): поиск материалов по запросу и чтение статей через headless Chrome — заголовок, дата, абзацы. Сайт блокирует curl пустым ответом (200, 0 байт), данные только через браузер. Применяй, когда нужны новости и аналитика РБК по компании, теме или событию."
+package: https://github.com/prikotov/rbc-core
 license: MIT
-version: 0.1.0
-updated: 2026-12-05 07:50 UTC
-hash: f7b0a1abd63b0f9d2720833ad30c60fe83276dd956d071599ab9efa2fd8e52dc
+version: 0.1.1
+updated: 2026-12-06 01:45 UTC
+hash: 0e5a3ddb884c35b303d27843d94d7638ac8945c841900757d27faded82c3fa8f
 ---
 
 # RBC Core
